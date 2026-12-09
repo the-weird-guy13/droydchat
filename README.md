@@ -1,5 +1,5 @@
-# DroydChat
-![Static Badge](https://img.shields.io/badge/Current-v1.0.1-17e84f)
+# DroydChat ![Static Badge](https://img.shields.io/badge/Current-v1.0.1-17e84f)
+
 custom chatting platform >:)
 
 Created by TacoBlocks12, DroydChat is a simple, easy to use chatting platform that features
