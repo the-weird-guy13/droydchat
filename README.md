@@ -1,4 +1,4 @@
-# DroydChat                                         ![Static Badge](https://img.shields.io/badge/Current-v1.0.1-17e84f)
+# DroydChat                                         ![Static Badge](https://img.shields.io/badge/Current-v1.0.1-17e84f)![GitHub last commit](https://img.shields.io/github/Last-commit:/the-weird-guy13/droydchat)
 
 custom chatting platform >:)
 
@@ -10,8 +10,4 @@ features are listed below:
 ### (Plus coming soon)
 
 
-
-# DroydChat
-
-![DroydChat](https://img.shields.io/badge/DroydChat-v1.0.1-008000)
-![Status](https://img.shields.io/badge/Status-Current-brightgreen)
+As more features are added to DroydChat, they will appear here.
