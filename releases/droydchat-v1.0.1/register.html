@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | DroydChat</title>
+  <script src="js/settings.js"></script>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-page">
+  <header class="site-header">
+    <a class="brand" href="login.html">
+      <img src="images/logo.jpg" alt="">
+      <div class="brand-copy"><h1>DroydChat</h1><span>by TacoBlocks12</span></div>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="features.html">Features</a>
+      <a href="support.html">Support</a>
+      <a href="settings.html">Settings</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="auth-main">
+    <form class="auth-card">
+      <h1>Create an account</h1>
+
+      <label for="username">Username</label>
+      <input id="username" name="username" autocomplete="username" minlength="3" maxlength="30" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" required>
+
+      <button id="registerBtn" type="submit">Register</button>
+      <p>Already have an account? <a href="login.html">Login</a></p>
+    </form>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

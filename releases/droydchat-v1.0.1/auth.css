@@ -1,0 +1,80 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-main {
+  width: min(100% - 32px, 460px);
+  margin: auto;
+  padding: 36px 0;
+}
+
+.auth-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: clamp(24px, 6vw, 42px);
+  border: 1px solid var(--border);
+  border-top: 8px solid var(--brand);
+  background: var(--surface);
+  box-shadow: 0 10px 28px rgb(0 0 0 / 30%);
+}
+
+.auth-card h1 {
+  margin: 0;
+  color: var(--brand);
+  font-size: 30px;
+}
+
+.auth-card .intro {
+  margin: 0 0 8px;
+  color: var(--text-muted);
+}
+
+.auth-card label {
+  margin-bottom: -8px;
+  font-weight: 700;
+}
+
+.auth-card input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--input);
+  color: var(--text);
+  font: inherit;
+}
+
+.auth-card input:focus {
+  outline: 2px solid var(--brand);
+  outline-offset: 1px;
+}
+
+.auth-card button {
+  min-height: 44px;
+  margin-top: 4px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--action);
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-card button:hover {
+  background: var(--action-hover);
+}
+
+.auth-card button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.auth-card p {
+  margin: 4px 0 0;
+  text-align: center;
+}

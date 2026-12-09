@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | DroydChat</title>
+  <script src="js/settings.js"></script>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpg" alt="">
+      <div class="brand-copy"><h1>DroydChat</h1><span>by TacoBlocks12</span></div>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="features.html">Features</a>
+      <a href="support.html">Support</a>
+      <a href="dms.html">Direct messages</a>
+    </nav>
+    <div class="account-actions">
+      <img class="account-avatar" id="profilePic" src="images/default.png" alt="">
+      <strong id="username">Loading...</strong>
+      <a class="button" href="settings.html">Settings</a>
+      <button class="button" id="logoutBtn" type="button">Log out</button>
+    </div>
+  </header>
+
+  <main class="home-main">
+    <h2 class="welcome">Welcome to DroydChat</h2>
+    <p>Pick up a conversation or find someone new to message.</p>
+    <a class="mainSelection" href="dms.html">
+      <span>
+        <h2>DMs</h2>
+        <p>Chat in private 1-on-1 conversations.</p>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="mainSelection" href="pubChats.html">
+      <span>
+        <h2>Public Chat</h2>
+        <p>Join a community chat and talk with everyone.</p>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+    <a class="mainSelection" href="privChat.html">
+      <span>
+        <h2>Private Chat</h2>
+        <p>Join private groups.</p>
+      </span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

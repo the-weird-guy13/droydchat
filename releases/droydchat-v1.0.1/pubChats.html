@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Public chat | DroydChat</title>
+  <script src="js/settings.js"></script>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/chat.css">
+</head>
+<body class="chat-page">
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpg" alt="">
+      <div class="brand-copy"><h1>DroydChat</h1><span>by TacoBlocks12</span></div>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="support.html">Support</a>
+      <a href="dms.html">Direct messages</a>
+    </nav>
+    <div class="account-actions">
+      <img class="account-avatar" id="profilePic" src="images/default.png" alt="">
+      <strong id="username">Loading...</strong>
+      <a class="button" href="settings.html">Settings</a>
+      <button class="button" id="logoutBtn" type="button">Log out</button>
+    </div>
+  </header>
+
+  <main class="public-chat-layout">
+    <section id="chat" aria-label="Public chat">
+      <div id="chatHeader">Public Chat</div>
+      <div id="messages" aria-live="polite">
+        <div class="empty-state">Join the conversation.</div>
+      </div>
+      <form id="input">
+        <input id="msgBox" type="text" placeholder="Type a public message..." autocomplete="off" maxlength="5000">
+        <button id="sendBtn" type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/api.js"></script>
+  <script src="js/public-chat.js"></script>
+</body>
+</html>

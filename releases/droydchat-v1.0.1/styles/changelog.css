@@ -1,0 +1,40 @@
+a {
+    cursor: pointer;
+    color: var(--brand);
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.verLabelCurrent {
+    display: inline-block;
+    margin-left: 8px;
+    margin-top: -6px;
+    padding: 2px 6px;
+    border-radius: 999999px;
+    background: rgb(0, 128, 0);
+    color: white;
+    font-size: 10px;
+}
+
+.verLabelAlpha {
+    display: inline-block;
+    margin-left: 8px;
+    margin-top: -6px;
+    padding: 2px 6px;
+    border-radius: 999999px;
+    background: rgb(223, 22, 7);
+    color: white;
+    font-size: 10px;
+}
+
+.verLabelBeta {
+    display: inline-block;
+    margin-left: 8px;
+    margin-top: -6px;
+    padding: 2px 6px;
+    border-radius: 999999px;
+    background: rgb(231, 137, 14);
+    color: white;
+    font-size: 10px;
+}
