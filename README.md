@@ -8,3 +8,10 @@ listed in the Features/Changelog tab of DroydChat are provided by default. All P
 features are listed below:
 
 ### (Plus coming soon)
+
+
+
+# DroydChat
+
+![DroydChat](https://img.shields.io/badge/DroydChat-v1.0.1-008000)
+![Status](https://img.shields.io/badge/Status-Current-brightgreen)
