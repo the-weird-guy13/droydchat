@@ -1,4 +1,4 @@
-# DroydChat ![Static Badge](https://img.shields.io/badge/Current-v1.0.1-17e84f)
+# DroydChat                                         ![Static Badge](https://img.shields.io/badge/Current-v1.0.1-17e84f)
 
 custom chatting platform >:)
 
@@ -7,4 +7,4 @@ DMs, public and private servers. Servers are free to create and add members. All
 listed in the Features/Changelog tab of DroydChat are provided by default. All Plus (+)
 features are listed below:
 
-# (Plus coming soon)
+### (Plus coming soon)
