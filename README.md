@@ -1,7 +1,4 @@
-# DroydChat  <span align='right'>![Static Badge](https://img.shields.io/badge/Current-v1.0.1-17e84f) ![GitHub last commit](https://img.shields.io/github/last-commit/the-weird-guy13/droydchat)</span>
-
-<img src='https://img.shields.io/badge/Current-v1.0.1-17e84f'>
-
+# DroydChat  <img src='https://img.shields.io/badge/Current-v1.0.1-17e84f'> <img src='https://img.shields.io/github/last-commit/the-weird-guy13/droydchat'>
 
 custom chatting platform >:)
 
