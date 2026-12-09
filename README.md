@@ -1,4 +1,4 @@
-# DroydChat  <img src='https://img.shields.io/badge/Current-v1.0.1-17e84f'> <img src='https://img.shields.io/github/last-commit/the-weird-guy13/droydchat'>
+# DroydChat  <span slign='right'><img src='https://img.shields.io/badge/Current-v1.0.1-17e84f'> <img src='https://img.shields.io/github/last-commit/the-weird-guy13/droydchat'></span>
 
 custom chatting platform >:)
 
